@@ -1,0 +1,19 @@
+{
+  "name": "node-redis-gateway",
+  "version": "1.0.0",
+  "description": "Sample API gateway in Node.js: API-key auth, Redis-backed rate limiting & daily quotas, routing, and HMAC-verified webhooks.",
+  "type": "module",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/start.js",
+    "test": "node --test"
+  },
+  "keywords": ["gateway", "api", "redis", "rate-limiting", "hmac", "webhook", "express"],
+  "author": "Flavien Verwaerde",
+  "license": "MIT",
+  "engines": { "node": ">=18" },
+  "dependencies": {
+    "express": "^4.19.2",
+    "ioredis": "^5.4.1"
+  }
+}
