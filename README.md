@@ -54,4 +54,4 @@ network required** (the pure logic is isolated from the Express/ioredis wiring).
 
 ## License
 
-MIT © Flavien Verwaerde
+© 2026 Flavien Verwaerde — All rights reserved. See LICENSE (proprietary, evaluation only).
